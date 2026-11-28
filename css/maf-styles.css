@@ -5,6 +5,10 @@ This section contains the basic styles for the page. */
     color: darkred;
 }
 
+.bgimage {
+    background-image: #f0bd94 url("maf-images/AdobeStock_home-backgroundpaper.jpg") no-repeat fixed center center;
+}
+
 /* This section contains the styles for the headings and the header of the page. */
 h1 {
     text-align: center;
