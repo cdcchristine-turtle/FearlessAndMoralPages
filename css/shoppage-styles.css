@@ -5,6 +5,16 @@ This section contains the basic styles for the page. */
     color: #1a4d30;
 }
 
+#greenbg {
+    background-image: url(../maf-images/AdobeStock_green-bgpaper.jpg);
+    background-size: cover;
+}
+
+.edge {
+    padding-left: 3em;
+}
+
+
 /* This section contains the styles for the headings and the header of the page. */
 h1 {
     text-align: center;
@@ -23,7 +33,7 @@ body a:hover {
 }
 
 header {
-    background-color: rgb(155, 170, 155);
+    background-color: #a4e693;
 }
 
 hr {
@@ -35,41 +45,41 @@ p {
 }
 
 /* This section contains the styles for the footer of the page. */
-footer>hr {
-    border: 3px solid #1a4d30;
+footer {
+    text-align: center;
 }
 
 /*This section is for the grid layout */
-#left nav {
+section {
     display: grid;
-    grid-template: repeat(3, auto) / 1fr;
-    gap: 20px;
-    padding: 0;
+    grid-template-columns: 10% 29% 29% 29%;
+    grid-template-rows: 300px 1fr 1fr;
+    gap: 15px;
 }
 
-#right {
-    display: grid;
-    grid-template-rows: repeat(2, 150px);
-    grid-template-columns: repeat(12, 1fr);
-    gap: 20px;
+section h2 {
+    background-color: #e1fdec;
+    vertical-align: middle;
+    text-align: center;
 }
 
-#right #title {
-    grid-column: 1 / span 12;
+#plato {
+    background-image: url(../maf-images/Plato-Exercise.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center top;
 }
 
-#right #product1 {
-    grid-column: 1 / span 4;
-    width: 75%;
+#benjamin {
+    background-image: url(../maf-images/BenjaminFranklin\ Anxiety.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center top;
 }
 
-#right #product2 {
-    grid-column: 5 / span 4;
-    width: 75%;
-}
-
-#right #product3 {
-    grid-column: 9 / span 4;
-    width: 75%;
-
+#goal {
+    background-image: url(../maf-images/Goal-Plan.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center top;
 }

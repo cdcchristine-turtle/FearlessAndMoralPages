@@ -5,8 +5,9 @@ This section contains the basic styles for the page. */
     color: darkred;
 }
 
-.bgimage {
-    background-image: #f0bd94 url("maf-images/AdobeStock_home-backgroundpaper.jpg") no-repeat fixed center center;
+#bgimage {
+    background-image: url("../maf-images/AdobeStock_home-backgroundpaper.jpg");
+    background-size: cover;
 }
 
 /* This section contains the styles for the headings and the header of the page. */
@@ -32,7 +33,7 @@ p {
 }
 
 header {
-    background-color: #bf9c40;
+    background-color: #f0bd94;
 }
 
 hr {
@@ -92,7 +93,7 @@ section1 {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    border: 6px ridge #bf9c40;
+    border: 6px ridge darkred;
     padding: 0 2em 0 2em;
     margin: 2em;
 }
@@ -115,6 +116,19 @@ section1.box5 {
 
 section1 ul {
     padding: .75em 3em 2em 3em;
+}
+
+/*This addition is to add padding for the elements that are not in the flex boxes*/
+body aside {
+    padding-left: 3em;
+}
+
+body section2 h2 {
+    padding-left: 2em;
+}
+
+body section2 ul {
+    padding-left: 6em;
 }
 
 /* This section contains the styles for the footer of the page. */

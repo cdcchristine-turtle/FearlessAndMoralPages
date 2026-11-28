@@ -5,6 +5,11 @@ This section contains the basic styles for the page. */
     color: midnightblue;
 }
 
+#blue-bgimg {
+    background-image: url(../maf-images/AdobeStock_blue-bgpaper.jpg);
+    background-size: cover;
+}
+
 /* This section contains the styles for the headings and the header of the page. */
 h1 {
     text-align: center;
@@ -17,8 +22,12 @@ h2 {
     color: black;
 }
 
+.edge {
+    padding-left: 3em;
+}
+
 header {
-    background-color: lightsteelblue;
+    background-color: #dadefe;
 }
 
 hr {
@@ -58,7 +67,7 @@ p {
     font-size: 1.2rem;
 }
 
-body {
+section1 {
     clear: both;
 }
 
@@ -67,7 +76,24 @@ a.hlink:hover {
     color: rebeccapurple;
 }
 
+/* This sections will be a grid layout 3 columns and 2 rows for inspirational stories*/
+div {
+    background-color: #f4f7ff;
+}
+
+section2 aside {
+    display: grid;
+    grid-template-rows: repeat(2, 150px);
+    grid-template-columns: repeat(3, 33%);
+    gap: 15px;
+}
+
 /* This section contains the styles for the footer of the page. */
 footer>hr {
     border: 3px solid midnightblue;
+}
+
+body footer {
+    padding-left: 3em;
+    text-align: center;
 }

@@ -5,6 +5,11 @@ This section contains the basic styles for the page. */
     color: darkred;
 }
 
+#homebg {
+    background-image: url(../maf-images/AdobeStock_home-backgroundpaper.jpg);
+    background-size: cover;
+}
+
 /* This section contains the styles for the headings and the header of the page. */
 h1 {
     text-align: center;
@@ -18,11 +23,15 @@ h2 {
 }
 
 header {
-    background-color: #bf9c40;
+    background-color: #f0bd94;
 }
 
 hr {
     border: 3px solid darkred;
+}
+
+aside {
+    padding-left: 3em;
 }
 
 p {
@@ -30,6 +39,6 @@ p {
 }
 
 /* This section contains the styles for the footer of the page. */
-footer>hr {
-    border: 3px solid darkred;
+footer {
+    text-align: center;
 }
