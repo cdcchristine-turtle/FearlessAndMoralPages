@@ -4,50 +4,48 @@
 <head>
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Christine De Castro">
   <meta name="description"
     content="Fearless and Moral Pages is an e-commerce site with a community hub supporting a clean, sober, and healthy lifestyle. Designed as a class project by Christine De Castro" />
+  <!--A Favicon was applied here-->
   <link rel="icon" type="image/x-icon" href="../FearlessAndMoralPages/maf-images/FaMP-phoenix.jpg">
-    <title>Fearless and Moral</title>
+  <title>Fearless and Moral</title>
   <link rel="stylesheet" href="css/maf-styles.css">
   <!--This HTML page is to be my FINAL PROJECT as well as a proof of concept design-->
 </head>
 
+<!-- This is a complete rebuild using the 12-column Grid system-->
+
 <body id="bgimage" alt="">
-  <header>
-    <hr>
+  <header class="cell">
     <h1>Fearless and Moral Pages</h1>
-    <hr>
   </header>
-  <!-- The main has the first flex box I ever built. I am lucky this still works.-->
-  <main>
-    <nav>
-      <ul>
-        <li>
-          <h2>Home</h2>
-        </li>
-        <li><a href="stories.html">
-            <h3>Stories</h3>
-          </a></li>
-        <li><a href="shop.html">
-            <h3>Shop</h3>
-          </a></li>
-        <li><a href="game.html">
-            <h3>Game</h3>
-          </a></li>
-      </ul>
-    </nav>
-    <img src="maf-images/DMA120_InClass-HeadSwitch.jpg" alt="Picture of Tia Tigra">
-    <aside>
-      <h3>We welcome you to be fearless in your pursuit of a moral, healthy, lifestyle. Maybe your goal is sobriety,
-        kindness, or freedom from a destructive habit or mindset.
-        Here you can find a spiritual uplift, a done it-doing it community, and the mini motivation for you or your
-        friend to thrive.</h3>
-    </aside>
-  </main>
-  <!-- As I learned more about grids and flex boxes I played around and added another box, I see much is still to be learned.-->
-  <section1>
-    <h1 class="box2">Resources</h1>
-    <ul class="box3">
+  <!--This new section changes the site navigation from column to row-->
+  <nav id="nav1">
+    <h2>Home</h2>
+  </nav>
+  <nav id="nav2">
+    <h3><a href="../FearlessAndMoralPages/stories.html">Stories</a></h3>
+  </nav>
+  <nav id="nav3">
+    <h3><a href="../FearlessAndMoralPages/shop.html">Shop</a></h3>
+  </nav>
+  <nav id="nav4">
+    <h3><a href="../FearlessAndMoralPages/game.html">Game</a></h3>
+  </nav>
+  <section id="help">
+    <h1>Community<br>Meetings</h1>
+    <ul>
+      <p>Find an <a href="https://www.aa.org/" class="hlink" target="_blank">AA</a> near you</p>
+      <p>Find a <a class="hlink" href="https://www.na.org/" target="_blank">NA</a></p>
+      <p>Find an <a class="hlink" href="https://www.al-anon.org/" target="_blank">Al-anon</a></p>
+      <p>Find a <a class="hlink" href="https://www.nar-anon.org/" target="_blank">Nar-anon</a></p>
+      <p>Find an <a class="hlink" href="https://al-anon.org/newcomers/teen-corner-alateen/" target="_blank">Alateen</a>
+      </p>
+      <p>or find <a class="hlink" href="https://www.988lifeline.org/" target="_blank">Help Now</a></p>
+    </ul>
+    <h1>Resources</h1>
+    <ul>
       <p><a href="https://mera.work/blog/time-management/time-management-challenges/" class="hlink" target="_blank">Time
           Management</a></p>
       <p><a href="https://www.therecoveryvillage.com/recovery/wellness/goal-setting-in-recovery/" class="hlink"
@@ -55,38 +53,36 @@
       <p><a href="https://youtu.be/YRRjaa-Yji0?si=AETSt4ZUBduOw2cl" class="hlink" target="_blank">Meditation Audio</a>
       </p>
     </ul>
-    <h1 class="box4">Community<br>Meetings</h1>
-    <ul class="box5">
-      <p>Find an <a href="https://www.aa.org/" class="hlink" target="_blank">AA</a> meeting near you</p>
-      <p>Find a <a class="hlink" href="https://www.na.org/" target="_blank">NA</a> meeting</p>
-      <p>Find an <a class="hlink" href="https://www.al-anon.org/" target="_blank">Al-anon</a> meeting</p>
-      <p>Find a <a class="hlink" href="https://www.nar-anon.org/" target="_blank">Nar-anon</a> meeting</p>
-      <p>Find an <a class="hlink" href="https://al-anon.org/newcomers/teen-corner-alateen/" target="_blank">Alateen</a>
-        meeting</p>
-      <p>or find <a class="hlink" href="https://www.988lifeline.org/" target="_blank">help now.</a></p>
-    </ul>
-  </section1>
-  <aside>
-    <h2>Don't over think. Find a message that speaks life to you.</h2>
+  </section>
+  <section id="s1">
+    <img src="maf-images/DMA120_InClass-HeadSwitch.jpg" alt="Picture of Tia Tigra" width="300px" height="400px">
+    <h3><br><br>We welcome you to be <strong><em>fearless</em></strong> in your pursuit of a moral, healthy, lifestyle. Maybe your goal is
+      sobriety, kindness, or freedom from a destructive habit or mindset.
+      Here you can find a spiritual uplift, a done it-doing it community, and the mini motivation for you or your
+      friend to thrive.</h3>
+  </section>
+  <section id="s2">
+    <img src="maf-images/FaMP-phoenix-black.jpg" alt="Drawing of Phoenix in a bow on black background">
+    <h2><br><br><br>Don't over think.<br>You are courageous just considering change.<br>Find a message that speaks life to you.</h2>
     <ul>
       <li>Read the <a href="stories.html">stories</a></li>
       <li>Print a free E-zine from our <a href="shop.html">store</a></li>
     </ul>
-  </aside>
-  <section2>
+  </section>
+  <section id="s3">
     <h2>Support the site and AAWS (Alcoholics Anonymous World Services) with a purchase. </h2>
     <ul>
-      <li>Order Books, Coins, or Publications</li>
-      <li>Order T-shirts, totes, stickers or Greeting Cards</li>
+      <li><a href="https://onlineliterature.aa.org/products" class="hlink" target="_blank">Order</a> Books, Coins, or
+        Publications</li>
+      <li><a href="shop.html">Order</a> T-shirts, totes, stickers or Greeting Cards</li>
       <li><a href="#top">Return to the Top</a></li>
     </ul>
-  </section2>
+  </section>
+  <footer>
+    <hr>
+    <br>
+    <p>&copy; Copyright 2026 People of Panache</p>
+  </footer>
 </body>
-
-<footer>
-  <hr>
-  <br>
-  <p>&copy; Copyright 2026 People of Panache</p>
-</footer>
 
 </html>

@@ -17,23 +17,19 @@ h1 {
 }
 
 h2 {
+    font-size: 1.5rem;
     font-style: italic;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Sans Unicode', sans-serif;
     color: black;
 }
 
 h3 {
-    text-align: left;
     font-size: 1.5rem;
     color: darkred;
 }
 
-p {
+p, li {
     font-size: 1.2rem;
-}
-
-header {
-    background-color: #f0bd94;
 }
 
 hr {
@@ -44,13 +40,111 @@ footer {
     text-align: center;
 }
 
-/* The main contains flex box styles of image and a nav menu side by side. */
-main {
-    display: flex;
-    flex-wrap: wrap;
+/* This section contains the new 12-column Grid design */
+body {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: 80px 60px 1fr 1fr 0.5fr 60px;
+    gap: 16px;
+    margin: auto;
+    width: auto;
+    height: 1fr;
     padding-top: 1em;
 }
 
+header {
+    grid-row: 1 / 2;
+    grid-column: 1 / span 12;
+}
+
+#nav1 {
+    grid-row: 2 / 3;
+    grid-column: 1 / span 3;
+    text-align: center;
+}
+
+#nav2 {
+    grid-row: 2 / 3;
+    grid-column: 4 / span 3;
+    text-align: center;
+}
+
+#nav3 {
+    grid-row: 2 / 3;
+    grid-column: 7 / span 3;
+    text-align: center;
+}
+
+#nav4 {
+    grid-row: 2 / 3;
+    grid-column: 10 / span 3;
+    text-align: center;
+}
+
+#help {
+    grid-row: 3 / 4;
+    grid-column: 1 / span 4;
+}
+
+#s1 {
+    grid-row: 3 / 4;
+    grid-column: 5 / span 8;
+    display: block;
+    border: 6px solid darkred;
+    padding: 0 2em;
+    margin: 2em;
+    min-width: 0;
+}
+
+#s1 img {
+    float: right;
+    margin: 1em;
+    border: 5px ridge darkred;
+    border-radius: 20%;
+    max-width: 100%;
+    height: auto;
+}
+
+#s1 h3 {
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+#s2 {
+    grid-row: 4 / 5;
+    grid-column: 1 / span 12;
+    display: block;
+    margin: 2em;
+    padding: 0 2em;
+}
+
+#s2 img {
+    float: left;
+    margin: 0 2em 1em 0.5em;
+    border: 5px ridge black;
+    border-radius: 20%;
+    max-width: 80%;
+    height: auto;
+}
+
+#s3 {
+    grid-row: 5 / 6;
+    grid-column: 1 / span 12;
+    margin-left: 2em;
+}
+
+footer {
+    grid-row: 6 / 7;
+    grid-column: 1 / span 12;
+}
+
+.cell {
+    background-color: #f0bd94;
+    border-top: 3px solid darkred;
+    border-bottom: 3px solid darkred;
+}
+
+/* old box system
 main ul {
     line-height: 2rem;
     list-style-type: none;
@@ -59,95 +153,34 @@ main ul {
     border-radius: 1em;
     padding: .75em 3em 2em 3em;
 }
-
-ul>li {
-    font-size: 1.2rem;
-}
-
-main img {
-    border: 5px ridge darkred;
-    border-radius: 20%;
-    flex-basis: 15%;
-    width: 300px;
-    height: 400px;
-    float: right;
-    margin-left: 1em;
-    margin-right: 1em;
-}
-
+ul>li { font-size: 1.2rem; } 
 main aside {
     flex-basis: 50%;
     padding-left: 1em;
     padding-right: 1em;
     text-align: left;
-}
+}  */
 
 /* This section contains the styles for the links and the footer of the page. */
 .hlink {
     color: black;
 }
 
-/* This section contains a second Flex Box for links that open to other websites. */
-section1 {
-    clear: right;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    border: 6px ridge darkred;
-    padding: 0 2em 0 2em;
-    margin: 2em;
-}
+/* This section contained a second Flex Box for links that open to other websites. 
 
-section1.box2 {
-    flex-basis: 20% 1 0;
-}
+section1.box2 { flex-basis: 20% 1 0; }
+section1.box3 { flex-basis: 30% 2 0; }
+section1.box4 { flex-basis: 20% 1 0; }
+section1.box5 { flex-basis: 30% 2 0; }
+section1 ul { padding: .75em 3em 2em 3em; } */
 
-section1.box3 {
-    flex-basis: 30% 2 0;
-}
-
-section1.box4 {
-    flex-basis: 20% 1 0;
-}
-
-section1.box5 {
-    flex-basis: 30% 2 0;
-}
-
-section1 ul {
-    padding: .75em 3em 2em 3em;
-}
-
-/*This addition is to add padding for the elements that are not in the flex boxes*/
-body aside {
-    padding-left: 3em;
-}
-
-body section2 h2 {
-    padding-left: 2em;
-}
-
-body section2 ul {
-    padding-left: 6em;
-}
-
-/* This section contains the styles for the footer of the page. */
-footer>hr {
-    border: 3px solid darkred;
-}
+/*This addition was to add padding for the elements that used to be in the flex boxes
+body aside { padding-left: 3em; }
+body section2 h2 { padding-left: 2em; }
+body section2 ul { padding-left: 6em; }  */
 
 /* This link style will be to change the default hover over the links that are not part of the navigation menu. */
-aside>ul a:hover {
-    font-size: 1.5rem;
-    color: rebeccapurple;
-}
-
-section1>ul a:hover {
-    font-size: 1.5rem;
-    color: rebeccapurple;
-}
-
-section2>ul a:hover {
-    font-size: 1.5rem;
+a:hover {
+    /* font-size: 1.5rem; */
     color: rebeccapurple;
 }
