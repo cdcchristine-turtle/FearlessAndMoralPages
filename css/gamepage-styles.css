@@ -1,5 +1,5 @@
-/* This css stylesheet is for the Home page of Fearless and Moral Pages.
-This section contains the basic styles for the page. */
+/* This css stylesheet was for the Home page of Fearless and Moral Pages.
+Now that page is so complicated this is all that remains of my basic styles for the page. */
 * {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: darkred;
@@ -41,4 +41,8 @@ p {
 /* This section contains the styles for the footer of the page. */
 footer {
     text-align: center;
+}
+
+a:hover {
+    color: rebeccapurple;
 }
