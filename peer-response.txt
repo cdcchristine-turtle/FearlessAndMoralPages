@@ -1,0 +1,10 @@
+1.	Stack the Top Section Vertically on Phones: When I narrowed the screen down to phone size, the menu on the left pushes your picture halfway off the right side of the screen and cut off the welcome paragraph. Using the same stacked layout you have on your Stories page via "@media query", would fix that right away! 
+
+I haven’t gotten a good grasp of @media query as of yet. However, I was able to address the issue when I redesigned the home page with the 12-column grid layout. I nested cell areas with images into a box display that allowed text to wrap below the images for different sizes. 
+
+2.	Set a Max Size on the Images: When I switched back to wide Responsive mode, the images on both the Home and Stories pages stretched super tall, made the text super tiny and hard to read, and pushed everything else way down the page, while on narrow screens it got cropped. Setting a "max-width" and "height: auto" on the images and a "max-width" on the main page container will keep everything proportional and easy to read on large screens as well.   
+
+I was able to address this issue when I gave a specified width and height in the html. Then corresponded the css to use 100% in the width and, as you suggested, auto for the height. Thank you.
+Peer Suggestions for Responsive Design & Usability:
+
+
