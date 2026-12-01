@@ -5,6 +5,12 @@ This section contains the basic styles for the page. */
     color: midnightblue;
 }
 
+/*Adding a custom font to stories page css*/
+@font-face {
+    font-family: AgravePro;
+    src: url(../css/AgravePro-SemiBold.ttf);
+}
+
 #blue-bgimg {
     background-image: url(../maf-images/AdobeStock_blue-bgpaper.jpg);
     background-size: cover;
@@ -20,6 +26,11 @@ h2 {
     font-style: italic;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Sans Unicode', sans-serif;
     color: black;
+}
+
+.font {
+    /*Coding to place new Google Font AgravePro */
+    font-family: AgravePro;
 }
 
 .edge {
@@ -72,7 +83,7 @@ section1 {
 }
 
 a.hlink:hover {
- /* font-size: 1.5rem; */
+    /* font-size: 1.5rem; */
     color: rebeccapurple;
 }
 

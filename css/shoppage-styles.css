@@ -14,7 +14,6 @@ This section contains the basic styles for the page. */
     padding-left: 3em;
 }
 
-
 /* This section contains the styles for the headings and the header of the page. */
 h1 {
     text-align: center;
@@ -28,7 +27,6 @@ h2 {
 }
 
 body a:hover {
-  /* font-size: 1.5rem; */
     color: rebeccapurple;
 }
 
