@@ -2,7 +2,7 @@
 This section contains the basic styles for the page. */
 * {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    color: midnightblue;
+    color: #191970;
 }
 
 /*Adding a custom font to stories page css*/
@@ -16,7 +16,68 @@ This section contains the basic styles for the page. */
     background-size: cover;
 }
 
-/* This section contains the styles for the headings and the header of the page. */
+/* This section contains the styles for the header of the page. */
+header {
+    background-color: #dadefe;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+/* This section contains the styles for the navigation and headings of the page. */
+nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    grid-template-areas: 
+        "home stories shop game";
+    grid-template-rows: 1fr;
+    gap: 10%;
+    margin: 0 auto;
+    line-height: 2rem;
+}   
+
+nav li {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    list-style-type: none;
+    justify-content: center;
+    text-align: center;
+}
+
+.home {
+    grid-area: home;
+    display: flex;
+    justify-content: center;
+    border: 3px solid midnightblue;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #dadefe;
+}
+
+.shop {
+    grid-area: shop;
+    display: flex;
+    justify-content: center;
+    border: 3px solid midnightblue;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #dadefe;
+}
+
+.game {
+    grid-area: game;
+    display: flex;
+    justify-content: center;
+    border: 3px solid midnightblue;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #dadefe;
+}
+
 h1 {
     text-align: center;
     text-shadow: -2px 2px 4px white;
@@ -28,6 +89,10 @@ h2 {
     color: black;
 }
 
+hr {
+    border: 3px solid midnightblue;
+}
+
 .font {
     /*Coding to place new Google Font AgravePro */
     font-family: AgravePro;
@@ -37,37 +102,20 @@ h2 {
     padding-left: 3em;
 }
 
-header {
-    background-color: #dadefe;
-}
-
-hr {
-    border: 3px solid midnightblue;
-}
-
-/* The main will contain flex layout withan image and a nav menu side by side. */
+/* The main will contain flex layout with an image, and description side by side. */
 main {
-    display: flex;
-    flex-direction: row;
-}
-
-nav {
-    line-height: 2rem;
-    list-style-type: none;
-    flex-basis: 10%;
-    float: left;
-    border-radius: 1em;
-    padding: .75em 3em 2em 3em;
+    display: block;
 }
 
 aside {
     font-size: 1rem;
     flex-basis: 60%;
-    padding: 3em 30em 3em 3em;
+    padding: 3em;
     color: midnightblue;
 }
 
 img {
+    image-size: auto;
     border: 2px solid midnightblue;
     border-radius: 50%;
     float: left;
@@ -78,8 +126,8 @@ p {
     font-size: 1.2rem;
 }
 
-section1 {
-    clear: both;
+#s1 {
+    clear: left;
 }
 
 a.hlink:hover {

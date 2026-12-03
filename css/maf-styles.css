@@ -17,6 +17,21 @@ This section contains the basic styles for the page. */
     }
 
     /* This section contains the styles for the headings and the header of the page. */
+    nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        contain: content;
+        min-width: 110px;
+        padding: 0.5em;
+        background-color: #f0bd94;
+        border: 3px solid darkred;
+        border-radius: 1.5em;
+        box-shadow: white -2px 2px 4px;
+        margin: auto;
+    }
+
     h1 {
         text-align: center;
         text-shadow: -2px 2px 4px white;
@@ -36,8 +51,7 @@ This section contains the basic styles for the page. */
         color: darkred;
     }
 
-    p,
-    li {
+    p, li {
         font-size: 1.2rem;
     }
 
@@ -53,7 +67,7 @@ This section contains the basic styles for the page. */
     body {
         display: grid;
         grid-template-columns: repeat(12, 1fr);
-        grid-template-rows: 80px 60px 1fr 1fr 0.5fr 60px;
+        grid-template-rows: 80px auto 1fr 1fr 0.5fr 60px;
         gap: 16px;
         margin: auto;
         width: auto;
@@ -69,6 +83,9 @@ This section contains the basic styles for the page. */
     #nav1 {
         grid-row: 2 / 3;
         grid-column: 1 / span 3;
+        border: none;
+        background: none;
+        box-shadow: none;
         text-align: center;
     }
 
