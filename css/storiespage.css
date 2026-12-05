@@ -1,19 +1,20 @@
-/* This css stylesheet is for the Home page of Fearless and Moral Pages.
-This section contains the basic styles for the page. */
+/* This css stylesheet is for the Stories page of FaMP. Were members tell their struggle to success, 
+and seekers can find connections through their journey.
+This section below contains the basic styles for the page. */
 * {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: #191970;
 }
 
-/*Adding a custom font to stories page css*/
-@font-face {
-    font-family: AgravePro;
-    src: url(../css/AgravePro-SemiBold.ttf);
-}
-
 #blue-bgimg {
     background-image: url(../maf-images/AdobeStock_blue-bgpaper.jpg);
     background-size: cover;
+}
+
+/*Adding a custom font for picture captions*/
+@font-face {
+    font-family: AgravePro;
+    src: url(../css/AgravePro-SemiBold.ttf);
 }
 
 /* This section contains the styles for the header of the page. */
@@ -115,7 +116,7 @@ aside {
 }
 
 img {
-    image-size: auto;
+    width: 30%;
     border: 2px solid midnightblue;
     border-radius: 50%;
     float: left;
@@ -142,9 +143,19 @@ div {
 
 section2 aside {
     display: grid;
-    grid-template-rows: repeat(2, 150px);
+    grid-template-rows: repeat(2, 1fr);
     grid-template-columns: repeat(3, 33%);
     gap: 15px;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 1.2rem;
+    border: 3px solid midnightblue;
+    border-radius: 1.5em;
 }
 
 /* This section contains the styles for the footer of the page. */
