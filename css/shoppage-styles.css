@@ -1,4 +1,4 @@
-/* This css stylesheet is for the Home page of Fearless and Moral Pages.
+/* This css stylesheet is for the Stories page of FaMP. Where visitors can print some things free andf shop gifts to support clean, sober, and healthy living.
 This section contains the basic styles for the page. */
 * {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -15,6 +15,13 @@ This section contains the basic styles for the page. */
 }
 
 /* This section contains the styles for the headings and the header of the page. */
+
+nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
 h1 {
     text-align: center;
     text-shadow: -2px 2px 4px white;
@@ -41,23 +48,78 @@ hr {
 p {
     font-size: 1.2rem;
 }
+/* This section contains the styles for the main navigation of the page. */
+nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    grid-template-areas: 
+        "home stories shop game";
+    grid-template-rows: 1fr;
+    gap: 10%;
+    margin: 0 auto;
+    line-height: 2rem;
+}   
+
+nav li {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    list-style-type: none;
+    justify-content: center;
+    text-align: center;
+}
+
+.home {
+    grid-area: home;
+    display: flex;
+    justify-content: center;
+    border: 3px solid #1a4d30;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #e1fdec;
+}
+
+.stories {
+    grid-area: stories;
+    display: flex;
+    justify-content: center;
+    border: 3px solid #1a4d30;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #e1fdec;
+}
+
+.game {
+    grid-area: game;
+    display: flex;
+    justify-content: center;
+    border: 3px solid #1a4d30;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #e1fdec;
+}
+
 
 /* This section contains the styles for the footer of the page. */
 footer {
     text-align: center;
 }
 
-/*This section is for the grid layout */
+/*This section is for the shopping grid layout */
 section {
     display: grid;
-    grid-template-columns: 10% 29% 29% 29%;
-    grid-template-rows: 300px 1fr 1fr;
+    grid-template-columns: minmax(110px, 10%) repeat(3, minmax(200px, 29%));
+   /* grid-template-rows: repeat(2, minmax(auto, 300px)) 1fr; */
     gap: 15px;
-}
+        
 
-section h2 {
+.title {
     background-color: #e1fdec;
-    vertical-align: middle;
+    border-radius: 1.5em;
+    display: flex;
+    content: contain;
+    align-items: center;
+    justify-content: center;
     text-align: center;
 }
 
@@ -66,18 +128,69 @@ section h2 {
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center top;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
 }
 
 #benjamin {
-    background-image: url(../maf-images/BenjaminFranklin\ Anxiety.jpg);
+    background-image: url(../maf-images/our-burden-sticker.png);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center top;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
 }
 
 #goal {
-    background-image: url(../maf-images/Goal-Plan.jpg);
+    background-image: url(../maf-images/cultivate-rose--ine_sticker.png);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center top;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+}
+
+#paper {
+    background-image: url(../maf-images/4th-Dimension_sticker.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right top;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+}
+
+#tees {
+    background-image: url(../maf-images/rooted-in-principles-white.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center top;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+}
+
+#gifts {
+    background-image: url(../maf-images/AABingo20220917.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center top;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
 }

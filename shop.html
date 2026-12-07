@@ -7,7 +7,7 @@
     <meta name="description"
         content="Fearless and Moral Pages is an e-commerce site with a community hub supporting a clean, sober, and healthy lifestyle." />
     <!--A Favicon was applied here-->
-    <link rel="icon" type="image/x-icon" href="../FearlessAndMoralPages/maf-images/FaMP-phoenix.jpg">
+    <link rel="icon" type="image/x-icon" href="maf-images/FaMP-phoenix.jpg">
     <title>Gifts and Goods</title>
     <link rel="stylesheet" href="css/shoppage-styles.css">
 
@@ -21,18 +21,10 @@
     <main>
         <nav class="edge">
             <ul>
-                <li><a href="index.html">
-                        <h3>Home</h3>
-                    </a></li>
-                <li><a href="stories.html">
-                        <h3>Stories</h3>
-                    </a></li>
-                <li>
-                    <h2>Shop</h2>
-                </li>
-                <li><a href="game.html">
-                        <h3>Game</h3>
-                    </a></li>
+                <li><h3 id="home"><a href="index.html">Home</a></h3></li>
+                <li><h3 id="stories"><a href="stories.html">Stories</a></h3></li>
+                <li><h2 id="shop">Shop</h2></li>
+                <li><h3 id="game"><a href="game.html">Game</a></h3></li>
             </ul>
         </nav>
         <hr>
@@ -53,20 +45,20 @@
     </body>
     <article>
         <h1>Shop Totes, T-shirts, and More!</h1>
-        <section class="edge">
+        <section>
             <!-- I had the idea that this could be a good display choice for a grid system, but my understanding with image containment in a grid cell and blocking each row is limited. After the hours of reading and comparing I realize why it can be good to scratch an entire page and build from a template.-->
-            <h2>Select a Meme</h2>
+            <h2 class="title">Select a Meme</h2>
             <p id="plato"></p>
             <p id="benjamin"></p>
             <p id="goal"></p>
-            <h2>Select Material</h2>
-            <h2>Paper Products</h2>
-            <h2>Totes & Tees</h2>
-            <h2>Gifts</h2>
-            <h2>Select Delivery</h2>
-            <h2>Port Orchard's <br><strong>Gathered by Josepine</strong></h2>
-            <h2>Silverdale's <br><strong>Bee Hill Bakery</strong></h2>
-            <h2>Ship it</h2>
+            <h2 class="title">Select Material</h2>
+            <p id="paper">Paper<br>Products</p>
+            <p id="tees">Totes<br>& Tees</p>
+            <p id="gifts">Gifts &<br>Freebies</p>
+            <h2 class="title">Select Delivery</h2>
+            <h2 class="title">Port Orchard's <br><strong>Gathered by Josepine</strong></h2>
+            <h2 class="title">Silverdale's <br><strong>Bee Hill Bakery</strong></h2>
+            <h2 class="title">Ship it</h2>
         </section>
     </article>
 

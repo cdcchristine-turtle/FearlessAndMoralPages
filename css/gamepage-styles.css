@@ -1,5 +1,4 @@
-/* This css stylesheet was for the Home page of Fearless and Moral Pages.
-Now that page is so complicated this is all that remains of my basic styles for the page. */
+/* This css stylesheet is for the Games page of FaMP. */
 * {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: darkred;
@@ -10,7 +9,7 @@ Now that page is so complicated this is all that remains of my basic styles for 
     background-size: cover;
 }
 
-/* This section contains the styles for the headings and the header of the page. */
+/* This section contains the styles for the headings and the navigationheader of the page. */
 h1 {
     text-align: center;
     text-shadow: -2px 2px 4px white;
@@ -37,6 +36,52 @@ aside {
 p {
     font-size: 1.2rem;
 }
+
+nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0.5em;
+    margin: auto;
+}
+
+nav ul {
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    grid-template-areas: 
+        "home stories shop game";
+    grid-template-rows: 1fr;
+    gap: 10%;
+    margin: 0 auto;
+    line-height: 2rem;
+}
+
+.home {
+    grid-area: home;
+    display: flex;
+    border: 3px solid darkred;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #f0bd94;
+}
+
+.shop {
+    grid-area: shop;
+    border: 3px solid darkred;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #f0bd94;
+}
+
+.stories {
+    grid-area: stories;
+    border: 3px solid darkred;
+    border-radius: 1.5em;
+    box-shadow: white -2px 2px 4px;
+    background-color: #f0bd94;
+}
+
 
 /* This section contains the styles for the footer of the page. */
 footer {
