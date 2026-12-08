@@ -26,57 +26,51 @@ nav {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
+    justify-content: center;
+
 }
 
-/* This section contains the styles for the navigation and headings of the page. */
 nav ul {
     display: grid;
     grid-template-columns: repeat(4, 25%);
-    grid-template-areas: 
+    grid-template-areas:
         "home stories shop game";
-    grid-template-rows: 1fr;
+    grid-template-rows: auto;
     gap: 10%;
-    margin: 0 auto;
     line-height: 2rem;
-}   
-
-nav li {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
     list-style-type: none;
-    justify-content: center;
-    text-align: center;
 }
 
-.home {
+
+#home {
     grid-area: home;
-    display: flex;
-    justify-content: center;
     border: 3px solid midnightblue;
     border-radius: 1.5em;
     box-shadow: white -2px 2px 4px;
     background-color: #dadefe;
+    padding: 0 2em;
 }
 
-.shop {
+#shop {
     grid-area: shop;
-    display: flex;
-    justify-content: center;
     border: 3px solid midnightblue;
     border-radius: 1.5em;
     box-shadow: white -2px 2px 4px;
     background-color: #dadefe;
+    padding: 0 2em;
 }
 
-.game {
+#game {
     grid-area: game;
-    display: flex;
-    justify-content: center;
     border: 3px solid midnightblue;
     border-radius: 1.5em;
     box-shadow: white -2px 2px 4px;
     background-color: #dadefe;
+    padding: 0 2em;
+}
+
+#stories {
+    grid-area: stories;
 }
 
 h1 {
@@ -117,6 +111,7 @@ aside {
 
 img {
     width: 30%;
+    height: auto;
     border: 2px solid midnightblue;
     border-radius: 50%;
     float: left;
@@ -168,7 +163,6 @@ footer>hr {
     border: 3px solid midnightblue;
 }
 
-body footer {
-    padding-left: 3em;
+footer {
     text-align: center;
 }
